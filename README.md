@@ -72,7 +72,7 @@ Docker · Git · GitHub · Bitbucket · Pest · PHPUnit · CI/CD · JIRA · Scru
 # 📂 Principais Projetos
 
 ### [Bibleasy](https://bibleasy.com)
-Aplicação web full-stack em produção para leitura da Bíblia. Backend **Laravel + PostgreSQL** com API REST, cache Redis e Auth Sanctum. Frontend **Nuxt 4 + Vue 3 (TypeScript)** com SSR/SPA, Pinia, Zod e TailwindCSS.
+Aplicação web full-stack em produção para leitura da Bíblia. Backend **Laravel + PostgreSQL** com API REST, cache Redis e Auth Sanctum. Frontend **Nuxt 4 + Vue 3 (TypeScript)** com SSR/SPA, Pinia, Zod e TailwindCSS. CI/CD com **GitHub Actions** (testes, typecheck e build em PR; deploy automático no Coolify).
 
 ### [AuthTodo](https://github.com/viniciusrvcruz/authtodo-frontend)
 To-Do com autenticação multi-provider (**OAuth Google/GitHub** e OTP por e-mail) via cookies HTTP-only e Laravel Sanctum. Frontend Nuxt 4 + Vue 3 (TypeScript).
